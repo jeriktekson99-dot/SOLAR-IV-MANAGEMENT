@@ -1,0 +1,8 @@
+{
+  "name": "Solar Warehouse Inventory V1",
+  "description": "Physical stock tracking, warehouse operations, and technician material dispatch management for solar installation teams.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
